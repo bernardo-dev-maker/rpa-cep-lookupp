@@ -1,0 +1,12 @@
+# Pastas de cache e temporárias do UiPath
+.local/
+.tmh/
+.templates/
+.project/
+.settings/
+.objects/
+.entities/
+
+# Arquivos de log e temporários
+*.log
+*.tmp

@@ -1,0 +1,6 @@
+{
+  "Name": "rpa-cep-lookupp",
+  "ProjectType": "Process",
+  "Description": "rpa-cep-lookupp",
+  "MainFile": "Main.xaml"
+}
