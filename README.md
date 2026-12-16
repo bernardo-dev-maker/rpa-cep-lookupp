@@ -30,8 +30,18 @@ Robô RPA desenvolvido em UiPath para consulta automática de endereços a parti
 3. Digite um CEP válido (ex: `01001000`).
 4. Veja o endereço aparecer na tela.
 
-## 📸 Evidência
+##  Evidência
+### 1. Entrada do CEP
+![Input do CEP](print1-input-cep.png)
 
+### 2. Endereço retornado pela API
+![Endereço](print2-endereco.png)
+
+### 3. Tratamento de erro
+![Erro](print3-erro.png)
+
+### 4. CEP inválido
+![CEP inválido](cep_errado.png)
 
 ---
 Desenvolvido por [Bernardo Joaquim Domingos](https://github.com/bernardo-dev-maker)
